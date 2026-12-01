@@ -1,0 +1,15 @@
+system: Harborline Permits
+system_id: HLS-PERMITS
+organization: City of Harborline (fictional)
+baseline: FedRAMP Moderate subset
+assessment_id: AR-2026-Q1
+as_of: 2026-06-01
+period_start: 2026-03-01
+period_end: 2026-03-31
+summary: >
+  Synthetic quarterly review of a fictional municipal permitting system.
+  Ten base controls. No enhancements, no customer responsibility matrix,
+  and no inheritance from another system. The borough, the system, and
+  the people named in these files are invented. Procedures were notionally
+  run in March 2026. The register is dated June so a few milestones and
+  one acceptance are already late.

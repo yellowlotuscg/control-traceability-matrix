@@ -1,0 +1,53 @@
+# Paraphrased titles, not the NIST wording. Base controls only, no enhancements.
+# in_scope is an assessment decision. This example keeps all ten in scope.
+controls:
+  - id: AC-2
+    family: Access Control
+    title: Account lifecycle
+    statement: Create, review, and remove accounts, including accounts used by services.
+    in_scope: true
+  - id: AC-6
+    family: Access Control
+    title: Limit access to the job
+    statement: Grant only the access a role needs, and take the rest away.
+    in_scope: true
+  - id: AU-2
+    family: Audit and Accountability
+    title: Which events get logged
+    statement: Decide which events the system must log.
+    in_scope: true
+  - id: AU-6
+    family: Audit and Accountability
+    title: Reviewing logs
+    statement: Review those logs on a set schedule and follow up on what shows up.
+    in_scope: true
+  - id: CM-3
+    family: Configuration Management
+    title: Controlling changes
+    statement: Approve changes before they go in, including emergency changes.
+    in_scope: true
+  - id: CM-6
+    family: Configuration Management
+    title: Configuration baseline
+    statement: Apply a known configuration and check the system still matches it.
+    in_scope: true
+  - id: IA-2
+    family: Identification and Authentication
+    title: Authenticating organizational users
+    statement: Uniquely identify organizational users and require them to authenticate.
+    in_scope: true
+  - id: IR-4
+    family: Incident Response
+    title: Handling incidents
+    statement: Have a way to handle an incident, and use it when one happens.
+    in_scope: true
+  - id: RA-5
+    family: Risk Assessment
+    title: Vulnerability scans
+    statement: Scan the system for vulnerabilities and record what was in scope.
+    in_scope: true
+  - id: SI-2
+    family: System and Information Integrity
+    title: Installing fixes
+    statement: Install fixes for known flaws within the time the organization set.
+    in_scope: true

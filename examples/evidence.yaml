@@ -1,0 +1,98 @@
+workpapers:
+  - id: WP-AC-2-01
+    control_id: AC-2
+    title: Quarterly account review
+    owner: Priya Raman
+    tested_by: Owen Blake
+    date: 2026-03-11
+    result: exception
+    notes: >
+      Sample of 25 accounts from the 4 March export. svc-batch and svc-reports
+      had a blank owner and no review ticket in the last two quarters.
+  - id: WP-AC-6-01
+    control_id: AC-6
+    title: Role export against the approved matrix
+    owner: Priya Raman
+    tested_by: Owen Blake
+    date: 2026-03-12
+    result: pass
+    notes: >
+      Compared the 12 March role export to the approved matrix. The extra
+      report-admin grant seen in February was removed on 2 March, before
+      this sample.
+  - id: WP-AU-2-01
+    control_id: AU-2
+    title: Database audit policy against the logging standard
+    owner: Luis Ortega
+    tested_by: Helen Brooks
+    date: 2026-03-13
+    result: exception
+    notes: >
+      The logging standard requires admin DDL and privilege changes on the
+      permit database. The March policy export does not include those event
+      classes. Application login events are present.
+  - id: WP-AU-6-01
+    control_id: AU-6
+    title: January and February log-review tickets
+    owner: Luis Ortega
+    tested_by: Helen Brooks
+    date: 2026-03-13
+    result: pass
+    notes: >
+      Read the January and February review tickets. Both were closed by
+      someone other than the operator who runs the daily queue. The ticket
+      dates have no gap.
+  - id: WP-CM-3-01
+    control_id: CM-3
+    title: Sample of ten March changes
+    owner: Dana Cho
+    tested_by: Owen Blake
+    date: 2026-03-17
+    result: exception
+    notes: >
+      Ten changes from the March board. CHG-1844, an emergency rule change,
+      had no backout plan when it was implemented. The plan was added on
+      16 March, before this test.
+  - id: WP-CM-6-01
+    control_id: CM-6
+    title: App-server image against the baseline checklist
+    owner: Dana Cho
+    tested_by: Owen Blake
+    date: 2026-03-17
+    result: pass
+    notes: >
+      Compared the 11 March app-server image to the baseline checklist for
+      SSH, time sync, and local admin. No deviations.
+  - id: WP-IA-2-01
+    control_id: IA-2
+    title: Admin sign-in requires a second factor
+    owner: Priya Raman
+    tested_by: Helen Brooks
+    date: 2026-03-19
+    result: pass
+    notes: >
+      Admin path only. Both admin roles need a second factor before the
+      console creates a session. Public permit accounts are outside this
+      control.
+  - id: WP-IR-4-01
+    control_id: IR-4
+    title: After-hours tabletop
+    owner: Helen Brooks
+    tested_by: Dana Cho
+    date: 2026-03-18
+    result: pass
+    notes: >
+      Tabletop on 18 March for an after-hours outage. The on-call list named
+      a person who had left the team. The list was corrected before the
+      exercise ended. The other steps matched the procedure.
+  - id: WP-RA-5-01
+    control_id: RA-5
+    title: March scan scope
+    owner: Luis Ortega
+    tested_by: Owen Blake
+    date: 2026-03-20
+    result: exception
+    notes: >
+      The monthly scan covers the four app hosts. The container registry
+      used for the permit worker image is not in that scope. Images tagged
+      2026.02 and 2026.03 had no scan ticket.

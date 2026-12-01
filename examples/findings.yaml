@@ -1,0 +1,67 @@
+findings:
+  - id: F-AC2
+    control_id: AC-2
+    title: Quarterly review missed two service accounts
+    status: open
+    severity: moderate
+    description: >
+      svc-batch and svc-reports have no owner. Nobody reviewed them in the
+      last two quarters.
+    identified_on: 2026-03-11
+    evidence_ids:
+      - WP-AC-2-01
+  - id: F-AU2
+    control_id: AU-2
+    title: Admin database changes are not logged
+    status: open
+    severity: high
+    description: >
+      Admin DDL and privilege changes on the permit database are required
+      by the logging standard and are missing from the March policy.
+    identified_on: 2026-03-13
+    evidence_ids:
+      - WP-AU-2-01
+  - id: F-CM3
+    control_id: CM-3
+    title: Emergency change had no backout plan at implementation
+    status: closed
+    severity: low
+    description: >
+      CHG-1844 went in without a backout plan. The plan was written the
+      next day. Closed because the ticket now has the plan.
+    identified_on: 2026-03-17
+    evidence_ids:
+      - WP-CM-3-01
+  - id: F-IR4
+    control_id: IR-4
+    title: After-hours list named a former employee
+    status: closed
+    severity: low
+    description: >
+      The on-call list was wrong at the start of the tabletop and was
+      corrected before the exercise ended.
+    identified_on: 2026-03-18
+    evidence_ids:
+      - WP-IR-4-01
+  - id: F-RA5
+    control_id: RA-5
+    title: Container images are outside the monthly scan
+    status: open
+    severity: high
+    description: >
+      The permit worker registry is not in the monthly scan. Images
+      2026.02 and 2026.03 have no scan ticket.
+    identified_on: 2026-03-20
+    evidence_ids:
+      - WP-RA-5-01
+  - id: F-SI2
+    control_id: SI-2
+    title: Patch sample was not tested
+    status: open
+    severity: moderate
+    description: >
+      The test plan called for a sample of eight production packages.
+      Nobody filed a workpaper. Left open so the control is not blank.
+      No residual risk has been scored for it yet.
+    identified_on: 2026-03-27
+    evidence_ids: []

@@ -1,0 +1,99 @@
+risks:
+  - id: R-AC2
+    control_id: AC-2
+    finding_id: F-AC2
+    title: Service accounts with no owner
+    statement: >
+      Two service accounts have no owner, so a credential for either one
+      has nobody to call.
+    likelihood: moderate
+    impact: moderate
+    treatment: mitigate
+    milestones:
+      - id: M-AC2-1
+        action: Name an owner for svc-batch and svc-reports, or disable them.
+        owner: Priya Raman
+        due: 2026-04-30
+        status: open
+      - id: M-AC2-2
+        action: Add a 90-day inactivity check to the quarterly review.
+        owner: Priya Raman
+        due: 2026-07-15
+        status: open
+  - id: R-AU2
+    control_id: AU-2
+    finding_id: F-AU2
+    title: Admin database changes not logged
+    statement: >
+      Admin changes on the permit database are not in the logs the monthly
+      review looks at.
+    likelihood: moderate
+    impact: high
+    treatment: mitigate
+    milestones:
+      - id: M-AU2-1
+        action: >
+          Add admin DDL and privilege changes to the database audit policy,
+          and file one week of sample output with the workpaper.
+        owner: Luis Ortega
+        due: 2026-07-31
+        status: open
+  - id: R-CM3
+    control_id: CM-3
+    finding_id: F-CM3
+    title: Emergency change missing a backout plan
+    statement: >
+      One emergency change was implemented before its backout plan existed.
+      The plan was written afterward.
+    likelihood: low
+    impact: moderate
+    treatment: accept
+    acceptance:
+      owner: Dana Cho
+      expires_on: 2026-05-01
+      rationale: >
+        Accepted until the May change board confirmed the ticket. The board
+        item is done. The acceptance was never renewed or closed, and the
+        date has passed.
+    milestones:
+      - id: M-CM3-1
+        action: Confirm CHG-1844 at the May change board.
+        owner: Dana Cho
+        due: 2026-05-01
+        status: complete
+  - id: R-IR4
+    control_id: IR-4
+    finding_id: F-IR4
+    title: Stale after-hours contact
+    statement: >
+      The after-hours list was wrong at the start of the tabletop and was
+      corrected the same day. The next scheduled check is the annual exercise.
+    likelihood: low
+    impact: low
+    treatment: accept
+    acceptance:
+      owner: Helen Brooks
+      expires_on: 2026-12-31
+      rationale: >
+        The list was corrected during the exercise. Accepted until the next
+        annual tabletop.
+    milestones: []
+  - id: R-RA5
+    control_id: RA-5
+    finding_id: F-RA5
+    title: Container images outside the scan
+    statement: Images in the permit worker registry are not scanned with the hosts.
+    likelihood: high
+    impact: moderate
+    treatment: mitigate
+    milestones:
+      - id: M-RA5-1
+        action: Add the container registry to the monthly scan scope.
+        owner: Luis Ortega
+        due: 2026-05-15
+        status: open
+      - id: M-RA5-2
+        action: File scan tickets for images 2026.02 and 2026.03, or rebuild them.
+        owner: Luis Ortega
+        due: 2026-08-01
+        status: open
