@@ -8,6 +8,8 @@ license = "MIT"
 authors = [{ name = "Matthew Coggins" }]
 dependencies = ["PyYAML>=6"]
 
+[project.scripts]
+ctm = "control_traceability.cli:cli"
 
 [project.optional-dependencies]
 dev = ["pytest>=8", "ruff>=0.8"]
